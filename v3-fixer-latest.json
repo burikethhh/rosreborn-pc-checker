@@ -1,8 +1,8 @@
 {
-    "version":  "1.2.1",
-    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v1.2.1/ROSReborn-V3-Fixer.exe",
-    "sha256":  "8d2c8a5a0ed28cd3c6b43bb50c8d39f6f978921ae6d30956da524fad1b25622a",
-    "releaseNotes":  "v1.2.1: Code (1) / frida-agent injection diagnostics \u0026 fixes — detects \u0027refused to load frida-agent\u0027 errors, cleans stale %TEMP%\\frida-* folders, removes Zone.Identifier MOTW tags, adds optional Windows Defender exclusions (folders + ros64.exe + frida-helper), scans GPU drivers, x86+x64 runtimes, antivirus, conflicting anti-cheat/overlay hooks, Event Viewer crashes (24h), Defender/CodeIntegrity blocks (24h), and game_python_errors.log.",
-    "publishedUtc":  "2026-12-23T15:11:18.5996887+00:00",
+    "version":  "1.3.0",
+    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v1.3.0/ROSReborn-V3-Fixer.exe",
+    "sha256":  "8722e9c831d0afd757116c284ba5660285dff47e9c085c79fa0dfa991c9da22a",
+    "releaseNotes":  "v1.3.0: Enhanced multi-hop auto-updater — zero-lag GitHub Releases API fallback + cache-busted manifest, atomic PowerShell PID-wait swapper with unique backups (fixes multi-hop vA -\u003e vB -\u003e vC updates), automatic version sync, MOTW unblocking, and --cli --apply-update.",
+    "publishedUtc":  "2026-12-23T15:19:07.5345819+00:00",
     "mandatory":  false
 }
