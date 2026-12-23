@@ -1,0 +1,50 @@
+{
+    "version":  "1.2.2",
+    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v1.2.2/ROSReborn-PC-Checker.exe",
+    "sha256":  "dde2b438082ffe2a93e469c0dd1ece6a5493ce2ee00d0b981d7e3754caa24786",
+    "releaseNotes":  "v1.2.2: REBORN V3 UI overhaul, strict 2-tier anti-false-ban verdict translator, polymorphic BeastHax/H2 detection, GitHub raw auto-update endpoint, and Future Tools Hub.",
+    "publishedUtc":  "2026-12-23T01:10:33.5733857+00:00",
+    "mandatory":  false,
+    "tools":  [
+                  {
+                      "id":  "pc-cheat-checker",
+                      "name":  "PC Cheat Checker",
+                      "version":  "1.2.2",
+                      "category":  "SECURITY",
+                      "status":  "AVAILABLE",
+                      "description":  "Standalone ROS:REBORN V3 forensic PC checker with strict 2-tier anti-false-ban scoping, ECDSA-sealed reports, and auto verdict translator.",
+                      "exeName":  "ROSReborn-PC-Checker.exe",
+                      "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v1.2.2/ROSReborn-PC-Checker.exe"
+                  },
+                  {
+                      "id":  "booster-pro",
+                      "name":  "Booster \u0026 Optimizer Pro",
+                      "version":  "1.0.0",
+                      "category":  "PERFORMANCE",
+                      "status":  "LOCAL",
+                      "description":  "Safe FPS booster \u0026 optimizer for Rules of Survival Reborn with optional other-player skin toggle.",
+                      "exeName":  "ROSBoosterSafe.exe",
+                      "downloadUrl":  ""
+                  },
+                  {
+                      "id":  "diskless-cafe-fix",
+                      "name":  "Diskless Cafe Fix Utility",
+                      "version":  "1.0.0",
+                      "category":  "UTILITY",
+                      "status":  "LOCAL",
+                      "description":  "Fixes the diskless internet cafe launcher re-download / locate-files loop.",
+                      "exeName":  "ROSReborn-Diskless-Fix.exe",
+                      "downloadUrl":  ""
+                  },
+                  {
+                      "id":  "v3-eac-gate",
+                      "name":  "V3 EAC Readiness Gate",
+                      "version":  "0.1.0",
+                      "category":  "QA",
+                      "status":  "COMING_SOON",
+                      "description":  "Upcoming ethical pre-release readiness verifier for ROS:REBORN V3 anti-cheat builds.",
+                      "exeName":  "",
+                      "downloadUrl":  ""
+                  }
+              ]
+}

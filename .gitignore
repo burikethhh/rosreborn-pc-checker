@@ -1,0 +1,7 @@
+*.exe
+*.dll
+*.pdb
+*.txt
+*.pem
+*.key
+.env
