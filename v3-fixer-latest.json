@@ -1,0 +1,8 @@
+{
+    "version":  "1.1.0",
+    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v1.1.0/ROSReborn-V3-Fixer.exe",
+    "sha256":  "94f8521342ae9dc5e73c63a56bdea12e239e10d017c15e33d01b1bc370e96797",
+    "releaseNotes":  "v1.1.0: Auto-update endpoint, Windows 10 ISRG Root X1 TLS trust repair (fixes Python SSLCertVerificationError integrity stop), exact V3 DEFAULT_GUARD foreign-file quarantine, 1-byte region / 0-byte flag synthesis for Instant Play, outdated Setup.exe detection via live V3 release API, drive-root guard \u0026 stray root cleanup, Electron subfolder walk-up, LocalAppData/Desktop/OneDrive deep discovery, and auto-close prompt for running ROS processes.",
+    "publishedUtc":  "2026-12-23T13:02:15.1477410+00:00",
+    "mandatory":  false
+}
