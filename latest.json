@@ -1,23 +1,23 @@
 {
-    "version":  "1.2.2",
-    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v1.2.2/ROSReborn-PC-Checker.exe",
-    "sha256":  "dde2b438082ffe2a93e469c0dd1ece6a5493ce2ee00d0b981d7e3754caa24786",
-    "releaseNotes":  "v1.2.2: REBORN V3 UI overhaul, strict 2-tier anti-false-ban verdict translator, polymorphic BeastHax/H2 detection, GitHub raw auto-update endpoint, and Future Tools Hub.",
-    "publishedUtc":  "2026-12-23T01:10:33.5733857+00:00",
+    "version":  "1.2.3",
+    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v1.2.3/ROSReborn-PC-Checker.exe",
+    "sha256":  "01d629859b48670a05484e10ae7dba1d828a9fc2e89e74b3b163023617b6cc65",
+    "releaseNotes":  "v1.2.3: Sleek borderless ROS:REBORN V3 UI overhaul, custom dark scrollbars, 5-layer empty state, fixed Tools Hub IDs, and hidden internal update endpoint.",
+    "publishedUtc":  "2026-12-23T01:24:25.7277032+00:00",
     "mandatory":  false,
     "tools":  [
                   {
-                      "id":  "pc-cheat-checker",
+                      "id":  "pc-checker",
                       "name":  "PC Cheat Checker",
-                      "version":  "1.2.2",
+                      "version":  "1.2.3",
                       "category":  "SECURITY",
                       "status":  "AVAILABLE",
                       "description":  "Standalone ROS:REBORN V3 forensic PC checker with strict 2-tier anti-false-ban scoping, ECDSA-sealed reports, and auto verdict translator.",
                       "exeName":  "ROSReborn-PC-Checker.exe",
-                      "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v1.2.2/ROSReborn-PC-Checker.exe"
+                      "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v1.2.3/ROSReborn-PC-Checker.exe"
                   },
                   {
-                      "id":  "booster-pro",
+                      "id":  "ros-booster",
                       "name":  "Booster \u0026 Optimizer Pro",
                       "version":  "1.0.0",
                       "category":  "PERFORMANCE",
@@ -27,7 +27,7 @@
                       "downloadUrl":  ""
                   },
                   {
-                      "id":  "diskless-cafe-fix",
+                      "id":  "diskless-fix",
                       "name":  "Diskless Cafe Fix Utility",
                       "version":  "1.0.0",
                       "category":  "UTILITY",
@@ -37,7 +37,7 @@
                       "downloadUrl":  ""
                   },
                   {
-                      "id":  "v3-eac-gate",
+                      "id":  "eac-qa-gate",
                       "name":  "V3 EAC Readiness Gate",
                       "version":  "0.1.0",
                       "category":  "QA",
