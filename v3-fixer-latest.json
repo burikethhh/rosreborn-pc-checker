@@ -1,8 +1,8 @@
 {
-    "version":  "2.1.0",
-    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.1.0/ROSReborn-V3-Fixer.exe",
-    "sha256":  "e51ee8c396b441007e9a0ae8b8daf5106fa3479b001a588d5cbe817028c9a3fa",
-    "releaseNotes":  "v2.1.0: Automatic Admin UAC elevation pill \u0026 prompt, smart low-disk-space check \u0026 Setup.exe spillover, multi-folder safe Reborn file harvesting, auto-repair for stale Electron SingletonLock \u0026 missing Microsoft VC++ x64/x86 runtime, and proactive auto-update before 1-Click Setup.",
-    "publishedUtc":  "2026-12-24T02:39:56.2843765+00:00",
+    "version":  "2.2.0",
+    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.2.0/ROSReborn-V3-Fixer.exe",
+    "sha256":  "dbd4b1286716297a2fe575d5912b1174a134e6022eafa5b17b4f30eb8b0ac035",
+    "releaseNotes":  "v2.2.0: Fixes Python 3.12 SSLCertVerificationError on Windows 10 PCs that already have ISRG Root X1 (installs official Let\u0027s Encrypt ISRG Root X2, purges expired 2020-2025 cross-signed ISRG Root X2/X1 intermediates from Windows CA store, and runs a real embedded Python 3.12 TLS verification probe before and after repair).",
+    "publishedUtc":  "2026-12-24T02:58:20.5768334+00:00",
     "mandatory":  false
 }

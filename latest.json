@@ -49,12 +49,12 @@
                   {
                       "id":  "v3-fixer",
                       "name":  "V3 One-Click Setup \u0026 Fixer",
-                      "version":  "2.1.0",
+                      "version":  "2.2.0",
                       "category":  "UTILITY",
                       "status":  "AVAILABLE",
-                      "description":  "One-click V3 setup \u0026 fixer: auto-elevates as Admin, smart low-disk-space spillover, multi-folder safe Reborn harvesting, stale SingletonLock + VC++ x64/x86 auto-install, ISRG Root X1 TLS \u0026 code (1) fixes, and multi-hop auto-update.",
+                      "description":  "One-click V3 setup \u0026 fixer: auto-elevates as Admin, installs ISRG Root X1 + X2 \u0026 purges expired CA certs, smart low-disk-space spillover, multi-folder safe Reborn harvesting, stale SingletonLock + VC++ x64/x86 auto-install, code (1) fixes, and multi-hop auto-update.",
                       "exeName":  "ROSReborn-V3-Fixer.exe",
-                      "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.1.0/ROSReborn-V3-Fixer.exe"
+                      "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.2.0/ROSReborn-V3-Fixer.exe"
                   }
               ]
 }
