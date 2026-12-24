@@ -1,13 +1,13 @@
 ﻿{
-  "version": "3.1.1",
+  "version": "3.1.2",
   "embeddedSetupVersion": "2026.12.23.2353-da20040840",
   "launcherZipSha256": "f9ddfbffcce3578fcc0ac9f7b90192cfbdb181efaae9f30f18f1ed293f6347ba",
   "fileName": "ROS-Reborn-V3-Universal-Setup.exe",
-  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.1.1/ROS-Reborn-V3-Universal-Setup.exe",
-  "sha256": "58125994ebcf13d82fb13aad53656935561de917d7dca1e4de4f2139e09c7c9e",
-  "sizeBytes": 251972450,
+  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.1.2/ROS-Reborn-V3-Universal-Setup.exe",
+  "sha256": "14bd9657f440e1d6e3c66dca01347442c0e83f0c67fcd261cf9fd10c05530d1a",
+  "sizeBytes": 251976034,
   "manifestCount": 533,
-  "releaseNotes": "v3.1.1 (Hardened Comshop Edition): Zero-PowerShell cmd.exe self-updater, native WinVerifyTrust & netsh firewall, on-demand elevation, diskless network/read-only client mode, Win7 TLS 1.2 & cert.pem repair, and Per-Monitor V2 DPI app.manifest.",
-  "publishedUtc": "2026-12-24T08:34:50Z",
+  "releaseNotes": "v3.1.2: Added simple built-in Comshop Guide & Limits tab (Main PC/Superclient vs Client PC steps + clear limits).",
+  "publishedUtc": "2026-12-24T08:43:57Z",
   "mandatory": false
 }

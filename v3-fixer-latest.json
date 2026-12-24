@@ -1,9 +1,9 @@
 ﻿{
-  "version": "3.1.1",
-  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.1.1/ROSReborn-V3-Fixer.exe",
-  "sha256": "2f4479b51bd8cc6dc9d6b8b24d53d3a3e6eaa7cf44fd5206b77bab25c3f4acb0",
-  "sizeBytes": 2548224,
-  "releaseNotes": "v3.1.1 (Hardened Comshop Edition): Zero-PowerShell cmd.exe self-updater (multi-mirror, Range resume, safe carry-over), native WinVerifyTrust & netsh firewall, on-demand elevation + CurrentUser\\Root fallback, Common Files cert.pem backup, Win7 TLS 1.2 registry fix, diskless network/read-only client mode, and app.manifest.",
-  "publishedUtc": "2026-12-24T08:34:50Z",
+  "version": "3.1.2",
+  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.1.2/ROSReborn-V3-Fixer.exe",
+  "sha256": "349babb3a5d19b1ccc709ddc2b2b68293176b36e7c312c6b9b2485cb7d32a5b1",
+  "sizeBytes": 2551808,
+  "releaseNotes": "v3.1.2: Added simple built-in Comshop Guide & Limits tab (Main PC/Superclient vs Client PC steps + clear limits).",
+  "publishedUtc": "2026-12-24T08:43:57Z",
   "mandatory": false
 }
