@@ -1,13 +1,13 @@
 ﻿{
-  "version": "3.1.0",
+  "version": "3.1.1",
   "embeddedSetupVersion": "2026.12.23.2353-da20040840",
   "launcherZipSha256": "f9ddfbffcce3578fcc0ac9f7b90192cfbdb181efaae9f30f18f1ed293f6347ba",
   "fileName": "ROS-Reborn-V3-Universal-Setup.exe",
-  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.1.0/ROS-Reborn-V3-Universal-Setup.exe",
-  "sha256": "d3af47b517a0f750ca0b8b59aeb95f99df96a7d2b0b9b26092b9bbda7dbe1de5",
-  "sizeBytes": 251955042,
+  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.1.1/ROS-Reborn-V3-Universal-Setup.exe",
+  "sha256": "58125994ebcf13d82fb13aad53656935561de917d7dca1e4de4f2139e09c7c9e",
+  "sizeBytes": 251972450,
   "manifestCount": 533,
-  "releaseNotes": "v3.1.0 (Comshop Edition): Native .NET Framework 4.6.2 zero-DLL Universal Setup (252.0 MB, zero %TEMP% extraction, opens in <1s on all Comshop & Windows 7/8/10/11 PCs).",
-  "publishedUtc": "2026-12-24T08:16:14Z",
+  "releaseNotes": "v3.1.1 (Hardened Comshop Edition): Zero-PowerShell cmd.exe self-updater, native WinVerifyTrust & netsh firewall, on-demand elevation, diskless network/read-only client mode, Win7 TLS 1.2 & cert.pem repair, and Per-Monitor V2 DPI app.manifest.",
+  "publishedUtc": "2026-12-24T08:34:50Z",
   "mandatory": false
 }

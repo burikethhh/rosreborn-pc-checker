@@ -1,9 +1,9 @@
 ﻿{
-  "version": "3.1.0",
-  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.1.0/ROSReborn-V3-Fixer.exe",
-  "sha256": "e4b4499512ab325a612dac0496ae4083cf2743fa00b0e2d13888124c3da42ca0",
-  "sizeBytes": 2530816,
-  "releaseNotes": "v3.1.0 (Comshop Edition): Native .NET Framework 4.6.2 (zero external DLLs, zero %TEMP% extraction, 2.5 MB Lite Fixer, Windows 7/8/10/11 AnyCPU). Fixes silent close after clicking Run on comshop PCs.",
-  "publishedUtc": "2026-12-24T08:16:14Z",
+  "version": "3.1.1",
+  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.1.1/ROSReborn-V3-Fixer.exe",
+  "sha256": "2f4479b51bd8cc6dc9d6b8b24d53d3a3e6eaa7cf44fd5206b77bab25c3f4acb0",
+  "sizeBytes": 2548224,
+  "releaseNotes": "v3.1.1 (Hardened Comshop Edition): Zero-PowerShell cmd.exe self-updater (multi-mirror, Range resume, safe carry-over), native WinVerifyTrust & netsh firewall, on-demand elevation + CurrentUser\\Root fallback, Common Files cert.pem backup, Win7 TLS 1.2 registry fix, diskless network/read-only client mode, and app.manifest.",
+  "publishedUtc": "2026-12-24T08:34:50Z",
   "mandatory": false
 }
