@@ -1,0 +1,13 @@
+﻿{
+  "version": "3.0.0",
+  "embeddedSetupVersion": "2026.12.23.2353-da20040840",
+  "launcherZipSha256": "f9ddfbffcce3578fcc0ac9f7b90192cfbdb181efaae9f30f18f1ed293f6347ba",
+  "fileName": "ROS-Reborn-V3-Universal-Setup.exe",
+  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.0.0/ROS-Reborn-V3-Universal-Setup.exe",
+  "sha256": "9c7794fec8bb6bf6e073984791dd3882b7d770dae62751d447c5fbae28280467",
+  "sizeBytes": 316641348,
+  "manifestCount": 533,
+  "releaseNotes": "All-in-one Universal V3 Setup & Fixer v3.0.0 (official V3 Setup 2026.12.23.2353 embedded, works 100% offline, all automatic repairs included).",
+  "publishedUtc": "2026-12-24T07:43:36Z",
+  "mandatory": false
+}

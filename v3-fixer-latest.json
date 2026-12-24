@@ -1,8 +1,9 @@
-{
-    "version":  "2.2.0",
-    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.2.0/ROSReborn-V3-Fixer.exe",
-    "sha256":  "dbd4b1286716297a2fe575d5912b1174a134e6022eafa5b17b4f30eb8b0ac035",
-    "releaseNotes":  "v2.2.0: Fixes Python 3.12 SSLCertVerificationError on Windows 10 PCs that already have ISRG Root X1 (installs official Let\u0027s Encrypt ISRG Root X2, purges expired 2020-2025 cross-signed ISRG Root X2/X1 intermediates from Windows CA store, and runs a real embedded Python 3.12 TLS verification probe before and after repair).",
-    "publishedUtc":  "2026-12-24T02:58:20.5768334+00:00",
-    "mandatory":  false
+﻿{
+  "version": "3.0.0",
+  "downloadUrl": "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v3.0.0/ROSReborn-V3-Fixer.exe",
+  "sha256": "acb1648216cf5c5071ab8ad13ad75ca28dc4f813a2956419f3d3ed5fa22909a4",
+  "sizeBytes": 67217122,
+  "releaseNotes": "v3.0.0: Universal Setup support with smart carry-over auto-updater, plus hosts hijack, dead proxy, SSL env, clock skew, AppCompat shim, DirectX 9, Firewall/CFA, NTFS ACL, and GPUCache auto-repairs.",
+  "publishedUtc": "2026-12-24T07:43:36Z",
+  "mandatory": false
 }
