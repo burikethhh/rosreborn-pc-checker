@@ -1,8 +1,8 @@
 {
-    "version":  "2.0.0",
-    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.0.0/ROSReborn-V3-Fixer.exe",
-    "sha256":  "380b3813b3d190e39ac9961daf3c6938717541466f3f053f53337364b1c89e4d",
-    "releaseNotes":  "v2.0.0: One-Click Setup \u0026 Launch — automatically downloads the latest V3 Setup (2026.12.23.2353-da20040840) if missing or outdated, reuses existing 8.15 GB game files, repairs alignment, ISRG Root X1 TLS, code (1) frida-agent / Defender exclusions, and launches V3 with full crash diagnostics.",
-    "publishedUtc":  "2026-12-24T02:27:28.0682262+00:00",
+    "version":  "2.1.0",
+    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.1.0/ROSReborn-V3-Fixer.exe",
+    "sha256":  "e51ee8c396b441007e9a0ae8b8daf5106fa3479b001a588d5cbe817028c9a3fa",
+    "releaseNotes":  "v2.1.0: Automatic Admin UAC elevation pill \u0026 prompt, smart low-disk-space check \u0026 Setup.exe spillover, multi-folder safe Reborn file harvesting, auto-repair for stale Electron SingletonLock \u0026 missing Microsoft VC++ x64/x86 runtime, and proactive auto-update before 1-Click Setup.",
+    "publishedUtc":  "2026-12-24T02:39:56.2843765+00:00",
     "mandatory":  false
 }

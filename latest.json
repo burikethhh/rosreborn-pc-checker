@@ -48,13 +48,13 @@
                   },
                   {
                       "id":  "v3-fixer",
-                      "name":  "V3 Install \u0026 File Fixer",
-                      "version":  "2.0.0",
+                      "name":  "V3 One-Click Setup \u0026 Fixer",
+                      "version":  "2.1.0",
                       "category":  "UTILITY",
                       "status":  "AVAILABLE",
-                      "description":  "Fixes ROS:REBORN V3 alignment, reuses existing V2/V3 files, repairs ISRG Root X1 TLS errors, detects outdated Setup.exe, diagnoses launcher crashes, fixes code (1) frida-agent blocks, and auto-updates cleanly across any version.",
+                      "description":  "One-click V3 setup \u0026 fixer: auto-elevates as Admin, smart low-disk-space spillover, multi-folder safe Reborn harvesting, stale SingletonLock + VC++ x64/x86 auto-install, ISRG Root X1 TLS \u0026 code (1) fixes, and multi-hop auto-update.",
                       "exeName":  "ROSReborn-V3-Fixer.exe",
-                      "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.0.0/ROSReborn-V3-Fixer.exe"
+                      "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.1.0/ROSReborn-V3-Fixer.exe"
                   }
               ]
 }
