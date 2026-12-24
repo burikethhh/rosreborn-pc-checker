@@ -1,8 +1,8 @@
 {
-    "version":  "1.3.0",
-    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v1.3.0/ROSReborn-V3-Fixer.exe",
-    "sha256":  "8722e9c831d0afd757116c284ba5660285dff47e9c085c79fa0dfa991c9da22a",
-    "releaseNotes":  "v1.3.0: Enhanced multi-hop auto-updater — zero-lag GitHub Releases API fallback + cache-busted manifest, atomic PowerShell PID-wait swapper with unique backups (fixes multi-hop vA -\u003e vB -\u003e vC updates), automatic version sync, MOTW unblocking, and --cli --apply-update.",
-    "publishedUtc":  "2026-12-23T15:19:07.5345819+00:00",
+    "version":  "2.0.0",
+    "downloadUrl":  "https://github.com/burikethhh/rosreborn-pc-checker/releases/download/v3-fixer-v2.0.0/ROSReborn-V3-Fixer.exe",
+    "sha256":  "380b3813b3d190e39ac9961daf3c6938717541466f3f053f53337364b1c89e4d",
+    "releaseNotes":  "v2.0.0: One-Click Setup \u0026 Launch — automatically downloads the latest V3 Setup (2026.12.23.2353-da20040840) if missing or outdated, reuses existing 8.15 GB game files, repairs alignment, ISRG Root X1 TLS, code (1) frida-agent / Defender exclusions, and launches V3 with full crash diagnostics.",
+    "publishedUtc":  "2026-12-24T02:27:28.0682262+00:00",
     "mandatory":  false
 }
